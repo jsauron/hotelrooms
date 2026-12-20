@@ -1,24 +1,21 @@
-# README
+# hotelrooms
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A **Ruby on Rails 8** app for managing hotel rooms. Work in progress: the project currently contains the app skeleton, Docker setup and **Kamal** deployment config.
 
-Things you may want to cover:
+## Stack
 
-* Ruby version
+Ruby on Rails 8 · Docker · Kamal
 
-* System dependencies
+## Run locally
 
-* Configuration
+```sh
+git clone https://github.com/jsauron/hotelrooms.git
+cd hotelrooms
+bundle install
+bin/rails db:prepare
+bin/dev
+```
 
-* Database creation
+## License
 
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+[MIT](LICENSE) · [Jeanne Sauron](https://github.com/jsauron)
