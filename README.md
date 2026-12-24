@@ -18,4 +18,6 @@ bin/dev
 
 ## License
 
-[MIT](LICENSE) · [Jeanne Sauron](https://github.com/jsauron)
+[MIT](LICENSE)
+
+<p align="center"><a href="https://github.com/jsauron">Made with 🤍 by Jeanne Sauron</a></p>
